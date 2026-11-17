@@ -43,7 +43,7 @@ Welcome! I specialize in engineering flawless digital ecosystems by eliminating 
 
 ### 📊 End-to-End Data Pipeline
 * **Automated Workflow:** Login ➔ Download ➔ Condition-based Transformation ➔ Cloud Upload.
-* **Result:** Replaced multi-step manual operations with a robust, error-free script.
+* **Result:** Replaced multi-step manual operations with a robust, error-free script..
 
 ---
 
